@@ -1,0 +1,113 @@
+/* ======= ESTILOS GERAIS ======= */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ======= TOPO ======= */
+header {
+  background-color: #000;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #fff !important;
+}
+
+.nav-link {
+  color: #fff !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #f0a500 !important;
+}
+
+
+/* ======= BANNER ======= */
+.banner {
+  background: url('../img/banner.png') center top / cover no-repeat;
+  height: 90vh;
+  color: #fff;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.banner::after {
+  /* Camada escura para contraste */
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.banner h1,
+.banner p,
+.banner a {
+  position: relative;
+  z-index: 2;
+}
+
+
+.banner h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.banner p {
+  font-size: 1.5rem;
+}
+
+/* ======= SOBRE ======= */
+#sobre h2 {
+  font-weight: 600;
+}
+
+/* ======= GALERIA ======= */
+#galeria img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+#galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* ======= VÍDEO ======= */
+#video {
+  background-color: #f9f9f9;
+}
+
+/* ======= RODAPÉ ======= */
+footer {
+  background-color: #000;
+  color: white;
+}
+
+/* ======= ANIMAÇÕES ======= */
+.animate-fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ======= CORREÇÃO MOBILE ======= */
+@media (max-width: 768px) {
+  .banner {
+    background-attachment: scroll; /* desativa o parallax no mobile */
+  }
+}
